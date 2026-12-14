@@ -24,7 +24,7 @@ export default function Home() {
     <div className="ticker"><span>WAIT FOR THE LIGHT</span><i>✦</i><span>LET THEM RUN A LITTLE WILD</span><i>✦</i><span>MAKE THE FRAME FEEL LIKE HOME</span><i>✦</i><span>WAIT FOR THE LIGHT</span></div>
     <section className="tagline" aria-label="The promise of Afterlight"><p>Plan around the light.<br/>Leave room for the story.</p></section>
     <Finder place={place} setPlace={setPlace} date={date} setDate={setDate} query={query} setQuery={setQuery} coords={coords} locate={locate} locating={locating} />
-    <TimingSection dayLabel={dayLabel} place={place} isToday={date === '2026-12-14'} selected={theme} onSelect={setTheme} />
+    <div id="results"><TimingSection dayLabel={dayLabel} place={place} isToday={date === '2026-12-14'} selected={theme} onSelect={setTheme} /></div>
     <WeatherSection place={place} coords={coords} date={date} />
     <section className="photo-story" aria-label="Photographs made in changing light"><div className="photo-story-copy"><p className="eyebrow">The light is the point</p><h2>Notice what changes when the day starts to soften.</h2><p>Use the forecast as a starting point, then make space for the photographs that only happen when you slow down.</p></div><div className="photo-story-grid"><img src="/images/photographer-light.jpg" alt="Photographer making a portrait in warm evening light"/><img src="/images/portrait-blue-hour.jpg" alt="Portrait made in soft blue evening light"/></div></section>
     <footer><span className="brand"><span className="brand-mark">✦</span> afterlight</span><span>For the photographs you almost didn’t take.</span><span>© 2026</span></footer>
