@@ -1,0 +1,3 @@
+export function Hero() {
+  return <section className="hero" id="top"><div className="hero-copy"><p className="eyebrow">A LITTLE WEATHER MAGIC FOR PHOTOGRAPHERS</p><h1>Make room<br/>for the <em>glow.</em></h1><p className="intro">Golden hour, blue hour and all the lovely in-between bits — for wedding days, family stories and the five minutes you found between school pick-up and dinner.</p><a className="hero-link" href="#finder">Find tonight’s light <span>↓</span></a></div><div className="sun-disc" aria-hidden="true"><div className="sun-glow"/><div className="sun"/></div><div className="hero-note"><span>FOR WEDDING TOGS · FAMILY TOS · MUMS WITH CAMERAS</span><span className="line"/></div></section>
+}
